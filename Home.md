@@ -1,9 +1,14 @@
 # GovOn Wiki
 
-온디바이스 AI 민원 분석·처리 시스템 GovOn의 프로젝트 문서입니다.
+GovOn — 정부 민원 AI 어시스턴트 프로젝트 Wiki입니다.
 
-## 문서 목록
+## 빠른 링크
+- [Getting Started](Getting-Started) — 설치 및 실행 가이드
+- [Development Guide](Development-Guide) — 개발 규칙 및 프로세스
+- [Troubleshooting](Troubleshooting) — 자주 발생하는 문제 해결
 
-- [[Getting-Started]] - 설치, 환경변수 설정, 추론 서버 기동, API 테스트
-- [[Development-Guide]] - 브랜치 전략, 데이터 파이프라인, 학습/양자화/평가 실행법
-- [[Troubleshooting]] - GPU OOM, vLLM 오류, FAISS 인덱스, API 인증 문제 해결
+## 외부 문서
+- [ADR 인덱스](https://github.com/umyunsang/GovOn/tree/main/docs/adr)
+- [아키텍처 상세](https://github.com/umyunsang/GovOn/tree/main/docs/architecture)
+- [CONTRIBUTING.md](https://github.com/umyunsang/GovOn/blob/main/CONTRIBUTING.md)
+- [SECURITY.md](https://github.com/umyunsang/GovOn/blob/main/SECURITY.md)
